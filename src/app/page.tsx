@@ -27,16 +27,10 @@ export default function Home() {
             Forestry mulching, excavation, and drainage for homeowners, farms,
             and communities around Northern Indiana.
           </p>
-          <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <Link
-              href="/contact"
-              className="inline-flex h-12 items-center justify-center rounded-sm bg-gold px-6 text-sm font-semibold text-pine"
-            >
-              Request a free estimate
-            </Link>
+          <div className="mt-8">
             <a
               href={site.phoneHref}
-              className="inline-flex h-12 items-center justify-center rounded-sm border border-cream/35 px-6 text-sm font-semibold text-cream"
+              className="inline-flex h-12 items-center justify-center rounded-sm bg-gold px-6 text-sm font-semibold text-pine"
             >
               Call {site.phone}
             </a>

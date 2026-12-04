@@ -60,16 +60,10 @@ export function Header() {
         <div className="hidden items-center gap-4 lg:flex">
           <a
             href={site.phoneHref}
-            className="text-sm font-semibold tracking-wide text-cream/90 hover:text-gold-soft"
+            className="rounded-sm bg-gold px-4 py-2 text-sm font-semibold text-pine transition hover:bg-gold-soft"
           >
             {site.phone}
           </a>
-          <Link
-            href="/contact"
-            className="rounded-sm bg-gold px-4 py-2 text-sm font-semibold text-pine transition hover:bg-gold-soft"
-          >
-            Free Estimate
-          </Link>
         </div>
 
         <button
