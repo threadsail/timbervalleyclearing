@@ -1,12 +1,11 @@
 import type { Metadata } from "next";
-import { ContactForm } from "@/components/ContactForm";
 import { SocialLinks } from "@/components/SocialLinks";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Request a land clearing estimate from Timber Valley Clearing. Call (260) 610-3538 or send job details from Bourbon, Indiana.",
+    "Contact Timber Valley Clearing. Call (260) 610-3538 or email nbrown@timbervalleyclearing.com. Bourbon, Indiana.",
 };
 
 export default function ContactPage() {
@@ -18,17 +17,17 @@ export default function ContactPage() {
             CONTACT
           </p>
           <h1 className="mt-3 font-display text-5xl tracking-wide sm:text-6xl">
-            Get an estimate.
+            Get in touch.
           </h1>
           <p className="mt-5 max-w-2xl text-lg text-cream/80">
-            Call is fastest. If you would rather write, send the town, acreage,
-            and what you want cleared.
+            Call is fastest. You can also email or find us on Facebook and
+            Instagram.
           </p>
         </div>
       </section>
 
-      <section className="mx-auto grid max-w-6xl items-start gap-10 px-4 py-16 pb-28 sm:px-6 lg:grid-cols-2">
-        <aside className="rounded-sm bg-pine p-8 pb-24 text-cream lg:pb-8">
+      <section className="mx-auto max-w-6xl px-4 py-16 pb-28 sm:px-6">
+        <aside className="max-w-xl rounded-sm bg-pine p-8 pb-24 text-cream lg:pb-8">
           <h2 className="font-display text-3xl tracking-wide">Talk to us</h2>
           <address className="mt-6 not-italic">
             <ul className="space-y-2 text-base leading-7 text-cream">
@@ -56,7 +55,6 @@ export default function ContactPage() {
             <SocialLinks />
           </div>
         </aside>
-        <ContactForm />
       </section>
     </>
   );

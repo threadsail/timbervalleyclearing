@@ -9,7 +9,7 @@ export const site = {
   phoneHref: "tel:+12606103538",
   email: "nbrown@timbervalleyclearing.com",
   address: {
-    street: "902 N. Thompson Street",
+    street: "440 Lincoln Hwy",
     city: "Bourbon",
     state: "IN",
     zip: "46504",
